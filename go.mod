@@ -1,6 +1,6 @@
 module github.com/go-steer/k8s-sre-agent
 
-go 1.26.6
+go 1.26.12
 
 require (
 	github.com/go-steer/mast v0.4.0
